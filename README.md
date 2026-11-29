@@ -120,6 +120,11 @@ Smaller, focused repos across Rust, Go, TypeScript and Nix. Every one has CI, an
 
 | Repo | What it does | Stack |
 |---|---|---|
+| [eth-block-check](https://github.com/Urthella/eth-block-check) | Checks what an Ethereum RPC serves for a block against the block hash: header, transactions, receipts, logs and withdrawals, then whether `eth_getLogs` left any log out | `TypeScript` · `Ethereum` |
+| [btc-sig-check](https://github.com/Urthella/btc-sig-check) | Verifies Bitcoin signatures from raw transactions, with no node: rebuilds each input's legacy, SegWit (BIP143) or Taproot (BIP341) signature hash, multisig included | `TypeScript` · `Bitcoin` |
+| [near-light-check](https://github.com/Urthella/near-light-check) | Follows NEAR's light client protocol: checks block producers' approvals by stake and each epoch's next producers, and shows who joins or leaves | `TypeScript` · `NEAR` |
+| [eth-proof-check](https://github.com/Urthella/eth-proof-check) | Checks Ethereum accounts, storage slots and ERC-20 balances against a block's state root, from `eth_getProof`'s Merkle-Patricia proofs | `TypeScript` · `Ethereum` |
+| [cosmos-commit-check](https://github.com/Urthella/cosmos-commit-check) | Verifies Cosmos chains' commits as a CometBFT light client does: header and validator set hashes, ed25519 votes, and skipping between distant heights | `TypeScript` · `Cosmos` |
 | [btc-block-audit](https://github.com/Urthella/btc-block-audit) | Checks Bitcoin blocks from their raw bytes, with no node: proof of work, merkle root, witness commitment, weight, BIP34 height, median time past and every difficulty adjustment's formula | `TypeScript` · `Bitcoin` |
 | [op-fee-audit](https://github.com/Urthella/op-fee-audit) | Recomputes the L1 data fee of every transaction on Base, OP Mainnet and the rest of the Superchain from its own bytes (FastLZ, Fjord), and checks each receipt agrees | `TypeScript` · `Ethereum` |
 | [blob-fee-audit](https://github.com/Urthella/blob-fee-audit) | Recomputes Ethereum's blob fee block by block, EIP-4844 as EIP-7918 changed it, against the blob schedule the node reports, and shows what the reserve price is doing | `TypeScript` · `Ethereum` |
