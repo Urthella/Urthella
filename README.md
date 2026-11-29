@@ -120,6 +120,7 @@ Smaller, focused repos across Rust, Go, TypeScript and Nix. Every one has CI, an
 
 | Repo | What it does | Stack |
 |---|---|---|
+| [mevzuat-agent](https://github.com/Urthella/mevzuat-agent) | Finds candidate articles in three Turkish laws for a plain-language question, in the browser or over MCP, and never answers for them. Tested on fixed questions: the right article is in the first five for 10 of 12 held out ([try it](https://urthella.github.io/mevzuat-agent/)) | `TypeScript` · `RAG` · `MCP` |
 | [eth-block-check](https://github.com/Urthella/eth-block-check) | Checks what an Ethereum RPC serves for a block against the block hash: header, transactions, receipts, logs and withdrawals, then whether `eth_getLogs` left any log out | `TypeScript` · `Ethereum` |
 | [btc-sig-check](https://github.com/Urthella/btc-sig-check) | Verifies Bitcoin signatures from raw transactions, with no node: rebuilds each input's legacy, SegWit (BIP143) or Taproot (BIP341) signature hash, multisig included | `TypeScript` · `Bitcoin` |
 | [near-light-check](https://github.com/Urthella/near-light-check) | Follows NEAR's light client protocol: checks block producers' approvals by stake and each epoch's next producers, and shows who joins or leaves | `TypeScript` · `NEAR` |
