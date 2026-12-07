@@ -120,6 +120,7 @@ Smaller, focused repos across Rust, Go, TypeScript and Nix. Every one has CI, an
 
 | Repo | What it does | Stack |
 |---|---|---|
+| [cargo-lock-publishers](https://github.com/Urthella/cargo-lock-publishers) | A GitHub Action that compares who published each crate in a Cargo.lock with the five releases before it, and fails when a crate went back to a token after trusted publishing or moved repository. On four real locks: 1,411 crates, 15 flagged versions, each checked by hand | `TypeScript` · `Supply chain` |
 | [pylock-provenance](https://github.com/Urthella/pylock-provenance) | Verifies the PyPI attestation of every file in a uv.lock or pylock.toml with Sigstore, and flags packages that stopped attesting or changed publisher. On five real locks: 722 packages, 283 verified, 9 flags, each checked by hand | `TypeScript` · `Supply chain` |
 | [eval-gate](https://github.com/Urthella/eval-gate) | A CI check that fails a pull request only when an eval got worse by more than noise: pairs the runs by question and tests the flipped answers with an exact McNemar test | `TypeScript` · `GitHub Actions` |
 | [mevzuat-agent](https://github.com/Urthella/mevzuat-agent) | Finds candidate articles in three Turkish laws for a plain-language question, in the browser or over MCP, and never answers for them. Tested on fixed questions: the right article is in the first five for 10 of 12 held out ([try it](https://urthella.github.io/mevzuat-agent/)) | `TypeScript` · `RAG` · `MCP` |
