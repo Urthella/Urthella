@@ -116,10 +116,14 @@ Five from-scratch builds around the problems that show up in real backends: conc
 
 ### 🧪 Latest builds
 
-Smaller, focused repos across Rust, Go, TypeScript and Nix. Every one has CI, and all but the Nix configs ship a reproducible Nix dev shell.
+Smaller, focused repos across Rust, Go, TypeScript and Nix. Nearly every one has CI and a reproducible Nix dev shell.
 
 | Repo | What it does | Stack |
 |---|---|---|
+| [gosum-audit](https://github.com/Urthella/gosum-audit) | Checks every line of a go.sum against the Go checksum database, with both of Go's signatures and the Merkle proofs, and fails CI when a hash is not the one everyone else has | `Go` · `Supply chain` |
+| [sideload-check](https://github.com/Urthella/sideload-check) | Tells you before you release an APK whether Play Protect or Android is likely to stop people from installing it, by reading its manifest and verifying its signatures | `TypeScript` · `Android` |
+| [sidemix](https://github.com/Urthella/sidemix) | Per-app volume and an output switch under Android's volume bar. No root, uses Shizuku | `Kotlin` · `Android` |
+| [breakpoint-calculator](https://github.com/Urthella/breakpoint-calculator) | Shows up to which exchange rate a Turkish lira deposit still pays when you convert back to dollars or euros. In Turkish, English and German, and works offline ([live](https://kirilma-noktasi.vercel.app)) | `JavaScript` · `PWA` |
 | [cargo-lock-publishers](https://github.com/Urthella/cargo-lock-publishers) | A GitHub Action that compares who published each crate in a Cargo.lock with the five releases before it, and fails when a crate went back to a token after trusted publishing or moved repository. On four real locks: 1,411 crates, 15 flagged versions, each checked by hand | `TypeScript` · `Supply chain` |
 | [pylock-provenance](https://github.com/Urthella/pylock-provenance) | Verifies the PyPI attestation of every file in a uv.lock or pylock.toml with Sigstore, and flags packages that stopped attesting or changed publisher. On five real locks: 722 packages, 283 verified, 9 flags, each checked by hand | `TypeScript` · `Supply chain` |
 | [eval-gate](https://github.com/Urthella/eval-gate) | A CI check that fails a pull request only when an eval got worse by more than noise: pairs the runs by question and tests the flipped answers with an exact McNemar test | `TypeScript` · `GitHub Actions` |
