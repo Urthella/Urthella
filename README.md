@@ -120,6 +120,12 @@ Smaller, focused repos across Rust, Go, TypeScript and Nix. Nearly every one has
 
 | Repo | What it does | Stack |
 |---|---|---|
+| [jsonv2-check](https://github.com/Urthella/jsonv2-check) | Finds the Go types whose JSON changes, or fails, when code moves from encoding/json to encoding/json/v2, and fixes some of them | `Go` · `Static analysis` |
+| [git3-check](https://github.com/Urthella/git3-check) | Finds what Git 3.0 will break in your scripts, CI, code and .git folder, before it is released | `TypeScript` · `Git` |
+| [vsr-lite](https://github.com/Urthella/vsr-lite) | Viewstamped Replication with a switch for each known defect, and a search that shows the data loss step by step | `Rust` · `Distributed systems` |
+| [debloat-check](https://github.com/Urthella/debloat-check) | Tells you what on your own phone speaks against removing a preinstalled Android app, before you remove it | `TypeScript` · `Android` |
+| [short-cert-check](https://github.com/Urthella/short-cert-check) | Finds the certbot, acme.sh, lego and cert-manager renewals that break when Let's Encrypt certificates get shorter in 2027 and 2028 | `Go` · `TLS` |
+| [swim-lite](https://github.com/Urthella/swim-lite) | The SWIM and Lifeguard failure detectors on a simulated network, measured against their papers | `Rust` · `Distributed systems` |
 | [gosum-audit](https://github.com/Urthella/gosum-audit) | Checks every line of a go.sum against the Go checksum database, with both of Go's signatures and the Merkle proofs, and fails CI when a hash is not the one everyone else has | `Go` · `Supply chain` |
 | [sideload-check](https://github.com/Urthella/sideload-check) | Tells you before you release an APK whether Play Protect or Android is likely to stop people from installing it, by reading its manifest and verifying its signatures | `TypeScript` · `Android` |
 | [sidemix](https://github.com/Urthella/sidemix) | Per-app volume and an output switch under Android's volume bar. No root, uses Shizuku | `Kotlin` · `Android` |
